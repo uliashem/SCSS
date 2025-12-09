@@ -1,0 +1,7 @@
+@use '../../../app/styles/vars.scss';
+
+.title {
+  color: var(--color-header-primary);
+  height: var(--title-height);
+  text-align: center;
+}

@@ -1,0 +1,12 @@
+@use  '../../../app/styles/vars.scss';
+
+.button {
+  padding: 12px 24px;
+  background: var(--color-btn-primary);
+  color: var(--color-primary);
+  border: none;
+  border-radius: var(--btn-radius);
+  cursor: pointer;
+  font-size: var(--text-btn-height);
+  transition: 0.2s;
+}
